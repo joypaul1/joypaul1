@@ -6,7 +6,10 @@ Since 2023 I have worked at Rangs Group on internal HR, collection and insurance
 
 ## Projects
 
+- **[fieldops-dispatch](https://github.com/joypaul1/fieldops-dispatch)**: work order marketplace in Node.js, TypeScript, React and MySQL, with row locks, idempotency keys and signed webhooks. Built with AI assistance
 - **[order-management-system](https://github.com/joypaul1/order-management-system)**: Laravel API for products, stock and orders, with JWT roles and feature tests
+- **[blooddoner](https://github.com/joypaul1/blooddoner)**: Laravel app to search blood donors by group and area and send requests
+- **[laravel-Quiz-System](https://github.com/joypaul1/laravel-Quiz-System)**: Laravel quiz and survey system with Excel question import
 
 ## Tools
 
